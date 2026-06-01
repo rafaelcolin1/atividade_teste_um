@@ -1,5 +1,5 @@
 <h4>Usuários Cadastrados</h4>
-
+<!-- Aqui tem uma tabela com todos os usuarios e senhas cadastrados -->
 <table border="1" cellpadding="3">
 
     <tr>
