@@ -1,4 +1,5 @@
 <?php
+//processo de login e conexão com o bd
     session_start();
 
     include("infra/db/connect.php");
@@ -30,7 +31,7 @@
 </head>
 <body>
     <h1>Sitema de Login Simples</h1>
-
+       <!-- Serve para mandar os dados para o servidor -->
     <form method="POST">
         <label>Usuário:</label>
         <input type="text" name="usuario">
