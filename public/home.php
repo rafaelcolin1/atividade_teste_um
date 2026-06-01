@@ -6,7 +6,7 @@ if(!isset($_SESSION["usuario"])){
 }
 
 include("../infra/db/connect.php");
-
+//processo de cadastro do usuario ao banco de dados
 if($_SERVER["REQUEST_METHOD"] == "POST"){
     $novoUsuario = $_POST['usuario'];
     $novaSenha = $_POST['senha'];
@@ -35,6 +35,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     <a href="logout.php"> Sair</a>
 
     <hr>
+    <!-- Manda os usuario para o servidor -->
     <h4>Cadastro de Novo Usuário.</h4>
     <form method="POST">
         <label>Usuário:</label>
