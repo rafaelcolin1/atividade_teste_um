@@ -1,3 +1,5 @@
+-- Banco de dados
+
 CREATE DATABASE sistema_simples_m1;
 
 USE sistema_simples_m1;
