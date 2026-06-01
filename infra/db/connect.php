@@ -1,5 +1,7 @@
 <?php
 
+// esta conectando o banco de dados
+
     $host = "localhost";
     $user = "root";
     $pass = "root";
